@@ -1,0 +1,7 @@
+dash
+flask
+pillow
+numpy
+opencv-python-headless
+torch
+boto3
